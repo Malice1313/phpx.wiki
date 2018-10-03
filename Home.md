@@ -7,22 +7,22 @@ To install it you have to download it first from its [official repository](https
 ## How to use PHPX in your project
 Open up your index.php located in **website_directory/index.php**, we need to tell each file like index.php you use to work with phpx as like this:
 
-`<?php
-	include("phpx/phpx.php");
-	phpx_start("index.php");
-?>
+`<?php`
+	`include("phpx/phpx.php");`
+	`phpx_start("index.php");`
+`?>`
 
-<HTML>
-	<HEAD>
-		<?php
-			phpx_head("Home", "Malice13", "Testpage for phpx framework");
-			//Load js and css
-			///phpx_loadCSS($css_array);
-			//phpx_loadJS($js_array);
-		?>
-	</HEAD>
-	<BODY>
-		<center><h1 class='phpx_blue'><?php phpx_print(0); ?></h1></center>
-	</BODY>
-</HTML>
-`
+`<HTML>`
+	`<HEAD>`
+		`<?php`
+			`phpx_head("Home", "Malice13", "Testpage for phpx framework");`
+			`//Load js and css`
+			`///phpx_loadCSS($css_array);`
+			`//phpx_loadJS($js_array);`
+		`?>`
+	`</HEAD>`
+	`<BODY>`
+		`<center><h1 class='phpx_blue'><?php phpx_print(0); ?></h1></center>`
+	`</BODY>`
+`</HTML>`
+
