@@ -8,7 +8,7 @@ To install it you have to download it first from its [official repository](https
 Open up your index.php located in **website_directory/index.php**, we need to tell each file like index.php you use to work with phpx as like this:
 
 `<?php`
-	`include("phpx/phpx.php");`\n
+	`include("phpx/phpx.php");\n`
 	`phpx_start("index.php");`
 `?>`
 
